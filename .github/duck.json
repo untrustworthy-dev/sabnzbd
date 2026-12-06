@@ -1,0 +1,12 @@
+{
+  "dependencies": [
+    {
+      "name": "sabnzbd",
+      "repo": "sabnzbd/sabnzbd",
+      "pattern": "^\\d+\\.\\d+\\.\\d+([A-Za-z]+\\d+)?$",
+      "versioning": { "scheme": "semver", "loose": true },
+      "includePrereleases": true,
+      "assetPattern": "^SABnzbd-\\d+\\.\\d+\\.\\d+([A-Za-z]+\\d+)?-src\\.tar\\.gz$"
+    }
+  ]
+}

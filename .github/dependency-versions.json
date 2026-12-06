@@ -1,0 +1,7 @@
+{
+  "sabnzbd": {
+    "version": "5.2.0RC3",
+    "url": "https://github.com/sabnzbd/sabnzbd/releases/download/5.2.0RC3/SABnzbd-5.2.0RC3-src.tar.gz",
+    "sha256": "5d9c5f0cdb5ecd21d19b0466abee47b5bba8cd786bdc8280ef92b78af2b46d3b"
+  }
+}
