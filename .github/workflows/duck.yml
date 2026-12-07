@@ -12,4 +12,4 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: untrustworthy-dev/actions/duck@9625c8626c531b7f8c4cf81a0b7d963e4a7db203cfe5e20fb8b7c411111d09c5
+      - uses: untrustworthy-dev/actions/duck@6f2a1e8a319357845ac4a66d96d8c704e6d9dbb85eecad9ef3ce90739aa8f972

@@ -21,7 +21,7 @@ jobs:
           jq -r 'to_entries[] | select(.value.locked == true)
                  | "::warning title=Locked dependency::\(.key) is locked at \(.value.version) and is not auto-updated"' \
             .github/dependency-versions.json
-      - uses: untrustworthy-dev/actions/container-build-push@9625c8626c531b7f8c4cf81a0b7d963e4a7db203cfe5e20fb8b7c411111d09c5
+      - uses: untrustworthy-dev/actions/container-build-push@6f2a1e8a319357845ac4a66d96d8c704e6d9dbb85eecad9ef3ce90739aa8f972
         with:
           username: ${{ vars.DOCKERHUB_USER }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
