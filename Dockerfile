@@ -79,7 +79,6 @@ ENV APP_BIN=python \
     PATH="/opt/venv/bin:$PATH" \
     PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
-    URL_BASE= \
     SABNZBD_HOST_WHITELIST=localhost,sabnzbd
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=5s --start-period=90s --retries=5 \
@@ -87,4 +86,4 @@ HEALTHCHECK --interval=30s --timeout=5s --start-period=90s --retries=5 \
 VOLUME [ "/config", "/downloads" ]
 USER nonroot
 ENTRYPOINT [ "/entry.sh" ]
-CMD [ "/opt/venv/bin/python", "/opt/sabnzbd/SABnzbd.py", "--server", "0.0.0.0:8080", "--browser", "0", "--config-file", "/config/sabnzbd.ini", "--logging", "1" ]
+CMD [ "/opt/venv/bin/python", "/opt/sabnzbd/SABnzbd.py", "--browser", "0", "--config-file", "/config/sabnzbd.ini", "--logging", "1" ]
