@@ -61,7 +61,7 @@ RUN --mount=type=cache,target=/var/cache,sharing=locked \
 set -uex
 umask 0022
 apk add --no-interactive 7zip curl libcurl-minimal libstdc++ python-3.14 tzdata
-mkdir -p /opt/sabnzbd /opt/venv
+mkdir -p /opt/sabnzbd /opt/venv /usr/local/bin
 cp -a /mnt/sabnzbd/. /opt/sabnzbd
 cp -a /mnt/venv/. /opt/venv
 cp /mnt/unrar /usr/local/bin/unrar
